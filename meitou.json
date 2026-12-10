@@ -1,0 +1,8 @@
+{
+  "id": "uwe-fixes",
+  "apiVersion": 4,
+  "version": "2.1.0",
+  "gameVersion": ">=0.25.1",
+  "assemblies": ["UweFixes.dll"],
+  "entry": "UweFixes.UweFixesMod"
+}

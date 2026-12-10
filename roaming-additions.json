@@ -1,0 +1,815 @@
+{
+  "1531884-rebirth.mod": {
+    "5027012-Universal Wasteland Expansion.mod": [
+      3,
+      0,
+      0
+    ],
+    "5027013-Universal Wasteland Expansion.mod": [
+      25,
+      0,
+      0
+    ]
+  },
+  "1533535-Bounties Expanded.mod": {
+    "5063948-Universal Wasteland Expansion.mod": [
+      7,
+      0,
+      0
+    ]
+  },
+  "1535115-Foulhounds.mod": {
+    "1535114-Foulhounds.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "1535437-Mist Ghouls.mod": {
+    "1535438-Mist Ghouls.mod": [
+      5,
+      0,
+      0
+    ]
+  },
+  "16842-gamedata.base": {
+    "5060977-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060978-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "16858-gamedata.base": {
+    "5060994-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060995-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060996-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "16866-gamedata.base": {
+    "5060989-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060990-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060991-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "2757411-Swamp Bandits.mod": {
+    "2757412-Swamp Bandits.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060973-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060974-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "2757430-Bonedog Colors.mod": {
+    "2757431-Bonedog Colors.mod": [
+      4,
+      0,
+      0
+    ]
+  },
+  "2757432-Bonedog Colors.mod": {
+    "2757431-Bonedog Colors.mod": [
+      4,
+      0,
+      0
+    ]
+  },
+  "2757479-Swamps Expanded.mod": {
+    "2757489-Swamps Expanded.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061002-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061003-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "2757484-Swamps Expanded.mod": {
+    "5061020-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061021-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061022-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "2757485-Swamps Expanded.mod": {
+    "2757488-Swamps Expanded.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061000-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061001-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "2757486-Swamps Expanded.mod": {
+    "2757487-Swamps Expanded.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060992-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060993-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "2757514-Shek Hunters.mod": {
+    "5060945-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060946-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060951-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "2759697-Minor Factions Expansion.mod": {
+    "2759698-Minor Factions Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060981-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5060982-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "2759723-Hiver Expansion.mod": {
+    "2759722-Hiver Expansion.mod": [
+      9,
+      0,
+      0
+    ]
+  },
+  "2759753-Diverse Fauna.mod": {
+    "2759755-Diverse Fauna.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "4011-gamedata.base": {
+    "5060356-Universal Wasteland Expansion.mod": [
+      8,
+      0,
+      0
+    ]
+  },
+  "4999202-Bandits Expansion.mod": {
+    "5061026-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061027-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061028-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "4999203-Bandits Expansion.mod": {
+    "5061029-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061030-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061031-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5007302--test Bonecats.mod": {
+    "5007296--test Bonecats.mod": [
+      2,
+      0,
+      0
+    ]
+  },
+  "5007841-Edit Dogs.mod": {
+    "5007843-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5007846-Edit Dogs.mod": {
+    "5007847-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5007867-Edit Dogs.mod": {
+    "5007859-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5007868-Edit Dogs.mod": {
+    "5007860-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5007869-Edit Dogs.mod": {
+    "5007870-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5007871-Edit Dogs.mod": {
+    "5007861-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5007872-Edit Dogs.mod": {
+    "5007862-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5007873-Edit Dogs.mod": {
+    "5007864-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5007879-Edit Dogs.mod": {
+    "5007878-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5009679-Universal Wasteland Expansion.mod": {
+    "5009678-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061008-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061009-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5009734-Universal Wasteland Expansion.mod": {
+    "5009735-Universal Wasteland Expansion.mod": [
+      3,
+      0,
+      0
+    ]
+  },
+  "5009737-Universal Wasteland Expansion.mod": {
+    "5009736-Universal Wasteland Expansion.mod": [
+      3,
+      0,
+      0
+    ]
+  },
+  "5027009-Universal Wasteland Expansion.mod": {
+    "5027012-Universal Wasteland Expansion.mod": [
+      3,
+      0,
+      0
+    ],
+    "5027013-Universal Wasteland Expansion.mod": [
+      25,
+      0,
+      0
+    ]
+  },
+  "5027010-Universal Wasteland Expansion.mod": {
+    "5027012-Universal Wasteland Expansion.mod": [
+      3,
+      0,
+      0
+    ],
+    "5027013-Universal Wasteland Expansion.mod": [
+      25,
+      0,
+      0
+    ]
+  },
+  "5027011-Universal Wasteland Expansion.mod": {
+    "5027012-Universal Wasteland Expansion.mod": [
+      3,
+      0,
+      0
+    ],
+    "5027013-Universal Wasteland Expansion.mod": [
+      25,
+      0,
+      0
+    ]
+  },
+  "5027039-Universal Wasteland Expansion.mod": {
+    "5027040-Universal Wasteland Expansion.mod": [
+      25,
+      0,
+      0
+    ]
+  },
+  "5027043-Universal Wasteland Expansion.mod": {
+    "5027040-Universal Wasteland Expansion.mod": [
+      25,
+      0,
+      0
+    ]
+  },
+  "5030028-Universal Wasteland Expansion.mod": {
+    "5007870-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5030075-Universal Wasteland Expansion.mod": {
+    "5007843-Edit Dogs.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "5030076-Universal Wasteland Expansion.mod": {
+    "56094-rebirth.mod": [
+      4,
+      0,
+      0
+    ]
+  },
+  "5031185-Universal Wasteland Expansion.mod": {
+    "5031187-Universal Wasteland Expansion.mod": [
+      3,
+      0,
+      0
+    ]
+  },
+  "5031186-Universal Wasteland Expansion.mod": {
+    "5031188-Universal Wasteland Expansion.mod": [
+      3,
+      0,
+      0
+    ]
+  },
+  "5031504-Universal Wasteland Expansion.mod": {
+    "5031503-Universal Wasteland Expansion.mod": [
+      100,
+      0,
+      0
+    ]
+  },
+  "5055199-Universal Wasteland Expansion.mod": {
+    "2757515-Shek Hunters.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061006-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061007-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5055207-Universal Wasteland Expansion.mod": {
+    "5055229-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061012-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061013-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5055210-Universal Wasteland Expansion.mod": {
+    "5061084-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061085-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061086-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5055214-Universal Wasteland Expansion.mod": {
+    "5055233-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061023-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061024-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5055218-Universal Wasteland Expansion.mod": {
+    "5055235-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061096-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061097-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5055221-Universal Wasteland Expansion.mod": {
+    "5055237-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061101-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061102-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5055222-Universal Wasteland Expansion.mod": {
+    "5055238-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061103-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061104-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5055223-Universal Wasteland Expansion.mod": {
+    "97902-rebirth.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5055225-Universal Wasteland Expansion.mod": {
+    "1535438-Mist Ghouls.mod": [
+      2,
+      0,
+      0
+    ]
+  },
+  "5060471-Universal Wasteland Expansion.mod": {
+    "5060472-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061004-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061005-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5060860-Universal Wasteland Expansion.mod": {
+    "5060928-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061014-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061015-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5060863-Universal Wasteland Expansion.mod": {
+    "5060929-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061016-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061017-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5061018-Universal Wasteland Expansion.mod": {
+    "5060928-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061014-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061015-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5061019-Universal Wasteland Expansion.mod": {
+    "5060929-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061016-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061017-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5061896-Universal Wasteland Expansion.mod": {
+    "5061900-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061901-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061902-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5061897-Universal Wasteland Expansion.mod": {
+    "5061900-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061901-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061902-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5061898-Universal Wasteland Expansion.mod": {
+    "5061903-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061904-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061905-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5061899-Universal Wasteland Expansion.mod": {
+    "5061903-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061904-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061905-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "5063481-Universal Wasteland Expansion.mod": {
+    "5060356-Universal Wasteland Expansion.mod": [
+      8,
+      0,
+      0
+    ],
+    "5063482-Universal Wasteland Expansion.mod": [
+      20,
+      0,
+      0
+    ],
+    "5063484-Universal Wasteland Expansion.mod": [
+      13,
+      0,
+      0
+    ]
+  },
+  "5063975-Universal Wasteland Expansion.mod": {
+    "5063976-Universal Wasteland Expansion.mod": [
+      4,
+      0,
+      0
+    ],
+    "5063977-Universal Wasteland Expansion.mod": [
+      2,
+      0,
+      0
+    ]
+  },
+  "5067960-Universal Wasteland Expansion.mod": {
+    "5067961-Universal Wasteland Expansion.mod": [
+      200,
+      0,
+      0
+    ]
+  },
+  "56086-rebirth.mod": {
+    "5061047-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061048-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "56142-rebirth.mod": {
+    "5061049-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ],
+    "5061050-Universal Wasteland Expansion.mod": [
+      1,
+      0,
+      0
+    ]
+  },
+  "66295-Boneyard Wolf.mod": {
+    "66297-Boneyard Wolf.mod": [
+      200,
+      0,
+      0
+    ]
+  }
+}
